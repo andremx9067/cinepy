@@ -1,24 +1,23 @@
 print('Bem vindo ao CinePy!')
+print('-'*20)
 
 from funcoes import adicionar_filme, listar_filmes, buscar_filme
 filmes_assistidos = []
 continuar = 's'
 
 while continuar == 's':
-    op = input('Escolha uma das opcões aqui -> adicionar filme, listar filmes, buscar filme: ')
-    
-    if op == 'adicionar filme':
-        quantidade = int(input('Digite a quantidade de filmes que deseja adicionar: '))
-        for i in range(quantidade):
-            nome = input('Digite aqui o nome do filme: ')
-            adicionar_filme(filmes_assistidos, nome)
-        print('filmes assistidos: ', filmes_assistidos)
+    print('Digite um numero:\n 1: adicionar filme\n 2: listar filmes\n 3: buscar filme\n')
+    op = input()
+    if op == "1":
+        
+        nome = input('Digite aqui o nome do filme: ')
+        adicionar_filme(filmes_assistidos, nome)
+        print('Filme adicionado!')
 
-    elif op == 'listar filmes':
+    elif op == '2':
         listar_filmes(filmes_assistidos)
 
-    elif op == 'buscar filme':
+    elif op == '3':
         buscar_filme(filmes_assistidos)
 
     continuar = input('continuar? (s/n): ').lower()
-
