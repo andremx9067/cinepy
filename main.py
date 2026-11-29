@@ -1,7 +1,8 @@
+print("========= CINEPY =========")
 print('Bem vindo ao CinePy!')
 print('-'*20)
 
-from funcoes import adicionar_filme, listar_filmes, buscar_filme
+from funcoes import adicionar_filme, listar_filmes, buscar_filme , remover_filme, avaliar_filme , editar_filme , adicionar_comentario
 filmes_assistidos = []
 continuar = 's'
 
