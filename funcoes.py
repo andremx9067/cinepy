@@ -1,5 +1,5 @@
-def adicionar_filme(filmes_assistidos,filme):
-    filme = [str(filme),"","","",""]
+def adicionar_filme(filmes_assistidos,nome):
+    filme = [str(nome), "", "", "", ""]
     filmes_assistidos.append(filme)
 
 def listar_filmes(filmes_assistidos):
@@ -44,13 +44,20 @@ def remover_filme(filmes_assistidos):
     if encontrado == False:
         print("Filme não encontrado!")
 
-def avaliar_filme(filme, filmes_assistidos):
-    if filme in filmes_assistidos:
-        print('escreva seu nota para "',filme,'"')
-        nota = input()
-        filme[1] = nota
-    else:
-        print('Erro! Tente novamente')
+def avaliar_filme( filmes_assistidos):
+    filme_avaliar = input('Digite o nome do filme que deseja avaliar: ').lower().strip()
+    encontrado = False
+    for filme in filmes_assistidos:
+        if filme[0].lower() ==  filme_avaliar:
+            nota = input('Digite sua nota para "' + filme[0] + '": ')
+            filme[1] = nota
+            print('Nota salva com sucesso!')
+            encontrado = True
+            break
+
+    if encontrado == False:
+        print('Filme não encontrado!')
+
         
         
     
