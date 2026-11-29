@@ -16,7 +16,7 @@ else:
     while continuar == 's':
 
         print('Digite um numero:\n 1: adicionar filme\n 2: listar filmes\n 3: buscar filme\n 4: editar filme\n 5: remover filme\n 6: avaliar filme\n 7: adicionar comentário\n')
-        op = input()
+        op = input().strip()
         print('-'*20)
         if op == "1":
             quantidade = int(input('Digite a quantidade de filmes que deseja adicionar: '))
@@ -52,5 +52,5 @@ else:
             print('Ops!parece que essa opção não existe.' )
 
         print('-'*20)
-        continuar = input('continuar? (s/n): ').lower()
+        continuar = input('continuar? (s/n): ').lower().strip()
     
