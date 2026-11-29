@@ -1,17 +1,10 @@
 print('Bem vindo ao CinePy!')
 print('-'*20)
 
-usuario = input('Seja bem vindo! qual o seu nome? ')
-idade = int(input('Digite aqui sua idade: '))
-
 from funcoes import adicionar_filme, listar_filmes, buscar_filme , remover_filme, avaliar_filme , editar_filme , adicionar_comentario
 
-if idade < 12:
-    print('Acesso negado! Você precisa ter pelo menos 12 anos para usar o CinePy.')
-else:
-    print('Olá', usuario, '! Vamos começar. ')
-    filmes_assistidos = []
-    continuar = 's'
+filmes_assistidos = []
+continuar = 's'
 
     while continuar == 's':
 
@@ -19,19 +12,9 @@ else:
         op = input().strip()
         print('-'*20)
         if op == "1":
-            quantidade = int(input('Digite a quantidade de filmes que deseja adicionar: '))
-            if quantidade > 1:
-                for i in range(quantidade):
-                    nome = input('Digite aqui o nome do filme: ')
-                    adicionar_filme(filmes_assistidos, nome)
-                print('Filmes adicionados!')
-            elif quantidade == 1:
-                nome = input('Digite aqui o nome do filme: ')
-                adicionar_filme(filmes_assistidos, nome)
-                print('Filme adicionado!')
-            else:
-                print('Quantidade inválida!')
-
+            nome = input('Digite aqui o nome do filme: ')
+            adicionar_filme(filmes_assistidos, nome)
+            print('Filme adicionado!')
         elif op == '2':
             listar_filmes(filmes_assistidos)
 
