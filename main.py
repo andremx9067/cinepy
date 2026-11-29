@@ -25,10 +25,12 @@ else:
                     nome = input('Digite aqui o nome do filme: ')
                     adicionar_filme(filmes_assistidos, nome)
                 print('Filmes adicionados!')
-            else:
+            elif quantidade == 1:
                 nome = input('Digite aqui o nome do filme: ')
                 adicionar_filme(filmes_assistidos, nome)
                 print('Filme adicionado!')
+            else:
+                print('Quantidade inválida!')
 
         elif op == '2':
             listar_filmes(filmes_assistidos)
@@ -49,7 +51,7 @@ else:
             adicionar_comentario(filmes_assistidos)
 
         else:
-            print('Ops!parece que essa opção não existe.' )
+            print('Ops! parece que essa opção não existe.' )
 
         print('-'*20)
         continuar = input('continuar? (s/n): ').lower().strip()
