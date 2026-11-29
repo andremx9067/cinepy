@@ -7,11 +7,11 @@ def listar_filmes(filmes_assistidos):
 
 def buscar_filme(filmes_assistidos):
 
-    buscar = input('Digite aqui o nome do filme que procura: ')
+    buscar = input('Digite aqui o nome do filme que procura: ').lower()
     encontrado = False
 
     for item in range(len(filmes_assistidos)):
-        if filmes_assistidos[item] == buscar:
+        if filmes_assistidos[item].lower() == buscar:
             print('filme encontrado: ',filmes_assistidos[item])
             encontrado = True
     
