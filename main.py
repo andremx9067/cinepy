@@ -1,8 +1,6 @@
 print('Bem vindo ao CinePy!')
 
 from funcoes import adicionar_filme, listar_filmes, buscar_filme
-
-
 filmes_assistidos = []
 continuar = 's'
 
