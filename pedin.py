@@ -18,3 +18,13 @@ def avaliar_filme( filmes_assistidos):
             return filmes_assistidos
     print('Filme não encontrado!')
     return filmes_assistidos
+
+def adicionar_comentario(filmes_assistidos):
+    filme_comentar = input("Digite o nome do filme que deseja comentar: ")
+    for filme in filmes_assistidos:
+        if filme.lower() == filme_comentar.lower():
+            comentario = input("Digite o comentário do filme: ")
+            print("Comentário adicionado com sucesso")
+            return filmes_assistidos
+    print("Filme não encontrado!")
+    return filmes_assistidos
