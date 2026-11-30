@@ -1,7 +1,7 @@
 def remover_filme(filmes_assistidos):
     filme_remover = input("Digite o nome do filme que deseja remover: ").lower()
     for filme in filmes_assistidos:
-        if filme. lower() == filme_remover:
+        if filme. lower() == filme_remover.lower():
             filmes_assistidos.remove(filme)
             print("Filme " , filme , " removido com sucesso!")
             return filmes_assistidos
@@ -25,6 +25,17 @@ def adicionar_comentario(filmes_assistidos):
         if filme.lower() == filme_comentar.lower():
             comentario = input("Digite o comentário do filme: ")
             print("Comentário adicionado com sucesso")
+            return filmes_assistidos
+    print("Filme não encontrado!")
+    return filmes_assistidos
+
+def editar_filme(filmes_assistidos):
+    filme_editar = input("Digite o nome do filme que deseja editar: ")
+    for i in range(len(filmes_assistidos)):
+        if filmes_assistidos[i].lower() == filme_editar.lower():
+            novo_nome = input("Digite o novo nome do filme: ")
+            filmes_assistidos[i] = novo_nome
+            print("Filme " , filme_editar , " editado com sucesso! Novo nome: " , novo_nome)
             return filmes_assistidos
     print("Filme não encontrado!")
     return filmes_assistidos
