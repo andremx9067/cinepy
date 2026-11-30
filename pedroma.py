@@ -4,6 +4,6 @@ def buscar_filme(filmes_assistidos, nome):
             return filme
 
 
-def editar_filme(indice, dado, nome):
-    filme = buscar_filme(nome)
+def editar_filme(filmes_assistidos, indice, dado, nome):
+    filme = buscar_filme(filmes_assistidos,nome)
     filme[indice] = dado
