@@ -1,7 +1,10 @@
+
 print('Bem vindo ao CinePy!')
 print('-'*20)
 
-from funcoes import (adicionar_filme, listar_filmes, buscar_filme , remover_filme, avaliar_filme , editar_filme , adicionar_comentario)
+import andre 
+import pedin 
+import pedroma
 
 filmes_assistidos = []
 continuar = 's'
@@ -40,4 +43,6 @@ while continuar == 's':
 
     print('-'*20)
     continuar = input('continuar? (s/n): ').lower().strip()
+    
+
     
