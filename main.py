@@ -17,26 +17,26 @@ while continuar == 's':
     
     if op == "1":
         nome = input('Digite aqui o nome do filme: ')
-        adicionar_filme(filmes_assistidos, nome)
+        andre.adicionar_filme(filmes_assistidos, nome)
         print('Filme adicionado!')
     
     elif op == '2':
-        listar_filmes(filmes_assistidos)
+        andre.listar_filmes(filmes_assistidos)
 
     elif op == '3':
-        buscar_filme(filmes_assistidos)
+        andre.buscar_filme(filmes_assistidos)
 
     elif op == '4':
-        editar_filme(filmes_assistidos)
+        pedin.editar_filme(filmes_assistidos)
 
     elif op == '5':
-        remover_filme(filmes_assistidos)
+        pedin.remover_filme(filmes_assistidos)
 
     elif op == '6':
-        avaliar_filme(filmes_assistidos)
+        pedin.avaliar_filme(filmes_assistidos)
 
     elif op == '7':
-        adicionar_comentario(filmes_assistidos)
+        pedin.adicionar_comentario(filmes_assistidos)
 
     else:
         print('Ops! parece que essa opção não existe.' )
