@@ -1,4 +1,9 @@
-def editar_filme(filmes_assistidos, nome, indice, dado):
+def buscar_filme(filmes_assistidos, nome):
     for filme in filmes_assistidos:
-        if filme[0].lower() == nome.lower():
-            filme[indice] = dado
+        if filme[0] == nome
+            return filme
+
+
+def editar_filme(indice, dado):
+    filme = buscar_filme(nome)
+    filme[indice] = dado
