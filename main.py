@@ -28,7 +28,7 @@ while continuar == 's':
         andre.buscar_filme(filmes_assistidos)
 
     elif op == '4':
-        pedin.editar_filme(filmes_assistidos)
+        pedroma.editar_filme(filmes_assistidos)
 
     elif op == '5':
         pedin.remover_filme(filmes_assistidos)
