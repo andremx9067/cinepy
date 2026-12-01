@@ -6,12 +6,13 @@ import andre
 import pedin 
 import pedroma
 
+favoritos = []
 filmes_assistidos = []
 continuar = 's'
 
 while continuar == 's':
 
-    print('Digite um numero:\n 1: adicionar filme\n 2: listar filmes\n 3: buscar filme\n 4: editar filme\n 5: remover filme\n 6: avaliar filme\n 7: adicionar comentário\n')
+    print('Digite um numero:\n 1: adicionar filme\n 2: listar filmes\n 3: buscar filme\n 4: editar filme\n 5: remover filme\n 6: avaliar filme\n 7: adicionar comentário\n 8: favoritar filme\n')
     op = input().strip()
     print('-'*20)
     
@@ -37,6 +38,10 @@ while continuar == 's':
 
     elif op == '7':
         pedin.adicionar_comentario(filmes_assistidos)
+
+    elif op == '8':
+        favorito = input('Digite aqui o filme que deseja favoritar: ').strip()
+        andre.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
 
     else:
         print('Ops! parece que essa opção não existe.' )

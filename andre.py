@@ -12,3 +12,27 @@ def buscar_filme(filmes_assistidos,nome):
         if filme.lower() == nome.lower():
             return True
     return False
+
+def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
+    encontrado = False
+
+    for filme in filmes_assistidos:
+        if filme[0].strip().lower() == favorito.lower().strip():
+            encontrado = True
+
+            ja_existe = False
+            for item in favoritos:
+                if item.lower().strip() == favorito.lower().strip():
+                    ja_existe = True
+                    break
+
+            if not ja_existe:
+                print('O filme:', favorito, 'foi adicionado a sua lista de favoritos!')
+                favoritos.append(favorito)
+            else:
+                print('Este filme já está em sua lista de favoritos!')
+
+            break
+
+    if not encontrado:
+        print('Ops! filme não encontrado.')
