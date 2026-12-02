@@ -31,7 +31,7 @@ while True:
         pedroma.editar_filme(filmes_assistidos)
 
     elif op == '5':
-        pedin.remover_filme(filmes_assistidos)
+        pedin.remover_filme(filmes_assistidos=pedin.remover_filme(filmes_assistidos))
     
     elif op == '6':
         pedin.avaliar_filme(filmes_assistidos)
