@@ -25,7 +25,7 @@ while True:
         andre.listar_filmes(filmes_assistidos)
     
     elif op == '3':
-        andre.buscar_filme(filmes_assistidos)
+        andre.buscar_filme(filmes_assistidos,nome)
     
     elif op == '4':
         pedroma.editar_filme(filmes_assistidos)
