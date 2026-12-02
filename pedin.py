@@ -1,9 +1,9 @@
 def remover_filme(filmes_assistidos):
-    filme_remover = input("Digite o nome do filme que deseja remover: ").lower()
+    filme_remover = input("Digite o nome do filme que deseja remover: ").lower().strip()
     for filme in filmes_assistidos:
-        if filme. lower() == filme_remover.lower():
+        if filme[0].lower() == filme_remover:
             filmes_assistidos.remove(filme)
-            print("Filme " , filme , " removido com sucesso!")
+            print("Filme", filme[0], "removido com sucesso!")
             return filmes_assistidos
     print("Filme não encontrado!")
     return filmes_assistidos
