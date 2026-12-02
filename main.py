@@ -14,7 +14,7 @@ while True:
     print('-'*20)
     
     if op == "1":
-        nome = input('Digite aqui o nome do filme: ').strip()
+        nome = input('Digite aqui o nome do filme: ').lower().strip()
         if nome:
             andre.adicionar_filme(filmes_assistidos, nome)
             print('Filme adicionado!')
