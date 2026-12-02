@@ -9,7 +9,7 @@ favoritos = []
 filmes_assistidos = []
 
 while True:
-    print('Digite um numero:\n 1: adicionar filme\n 2: listar filmes\n 3: buscar filme\n 4: editar filme\n 5: remover filme\n 6: avaliar filme\n 7: adicionar comentário\n 8: favoritar filme\n 9: Sair\n')
+    print(f' 1: Adicionar filme {' '*6} 2: Listar filmes\n 3: Buscar filme {' '*9} 4: Editar filme\n 5: Remover filme {' '*8} 6: Avaliar filme\n 7: Adicionar comentário {' '} 8: Favoritar filme\n 9: Sair\n')
     op = input().strip()
     print('-'*20)
     
