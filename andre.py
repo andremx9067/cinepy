@@ -6,11 +6,11 @@ def listar_filmes(filmes_assistidos):
     for item in range(len(filmes_assistidos)):
         print(item+1,':', filmes_assistidos[item])
 
-def buscar_filme(filmes_assistidos,nome):
+def buscar_filme(filmes_assistidos,buscar_nome):
     
-    for filme in range(len(filmes_assistidos)):
-        if filme.lower() == nome.lower():
-            return True
+    for filme in filmes_assistidos:
+        if filme[0].lower() == buscar_nome.lower():
+            return filme
     return False
 
 def adicionar_favoritos(favoritos, filmes_assistidos, favorito):

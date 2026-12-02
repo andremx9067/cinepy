@@ -25,7 +25,11 @@ while True:
         andre.listar_filmes(filmes_assistidos)
     
     elif op == '3':
-        andre.buscar_filme(filmes_assistidos,nome)
+        buscar_nome = input('Digite aqui o nome do filme que deseja buscar: ').lower()
+        if andre.buscar_filme(filmes_assistidos,buscar_nome):
+            print('Filme encontrado!\n',andre.buscar_filme(filmes_assistidos,buscar_nome))
+        else:
+            print('Filme não encontrado!')
     
     elif op == '4':
         pedroma.editar_filme(filmes_assistidos)
