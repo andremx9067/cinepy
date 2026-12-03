@@ -36,3 +36,11 @@ def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
 
     if not encontrado:
         print('Ops! filme não encontrado.')
+
+def listar_favoritos(favoritos):
+    
+    for item in range(len(favoritos)):
+        return print(item+1,':', favoritos[item])
+        
+
+    
