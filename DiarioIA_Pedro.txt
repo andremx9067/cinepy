@@ -1,1 +1,3 @@
-
+02/12/26
+  Coloração e formatação de texto no terminal
+Tirei duvidas sobre a biblioteca Rich e aprendi sobre codigos de escape ANSI
