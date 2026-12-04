@@ -1,7 +1,7 @@
 03/12
 Tirei duvidas na ia  sobre transformar codigos em arquivo csv
-
+------------------------------------------------------------------
 04/12
 Utilizei a IA para me ajudar a resolver um conflito que aconteceu ao executar o comando git pull origin main. O problema estava nos arquivos temporários da pasta __pycache__.
-
 Aprendi: que os arquivos __pycache__ são gerados automaticamente pelo Python e não precisam ser enviados ao GitHub. Também aprendi a utilizar o .gitignore para ignorar esses arquivos e comandos do Git para resolver conflitos e sincronizar o projeto com o repositório remoto.
+----------------------------------------------------------------------
