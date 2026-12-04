@@ -1,3 +1,20 @@
+DIARIO DE IA
+
+--------------------------------------------------------------
 02/12/26
-  Coloração e formatação de texto no terminal
-Tirei duvidas sobre a biblioteca Rich e aprendi sobre codigos de escape ANSI
+    Tópico: Coloração e formatação de texto no terminal
+Tirei duvidas sobre a biblioteca Rich
+Aprendi sobre codigos de escape ANSI
+
+--------------------------------------------------------------
+04/12/26
+    Tópico: Como evitar ValueError
+Perguntei como evitar erros de valor no input
+Aprendi a como usar as ferramentas try/except
+
+--------------------------------------------------------------
+04/12/26
+    Tópico: Função .lower()
+Perguntei e aprendi a como usar .lower() corretamente
+
+--------------------------------------------------------------
