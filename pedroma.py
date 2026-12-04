@@ -6,7 +6,10 @@ def editar_filme(filmes_assistidos):
     while True:
         try:
             indice = int(input())
-            break
+            if  0 <= indice <= 4:
+                break
+            else:
+                print("opção inválida! Tente novamente")
             
         except ValueError:
             print("Opção inválida! Tente novamente")
