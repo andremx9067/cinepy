@@ -24,6 +24,7 @@ def adicionar_comentario(filmes_assistidos):
     for filme in filmes_assistidos:
         if filme[0].lower() == filme_comentar.lower():
             comentario = input("Digite o comentário do filme: ")
+            filme.append(comentario)
             print("Comentário adicionado com sucesso")
             return filmes_assistidos
     print("Filme não encontrado!")
