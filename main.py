@@ -48,7 +48,7 @@ while True:
         andre.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
 
     elif op == '9':
-       andre.listar_favoritos(favoritos)
+       print(andre.listar_favoritos(favoritos))
     
     elif op == '10':
         print('Saindo...volte em breve!')

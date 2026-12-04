@@ -1,8 +1,10 @@
 def adicionar_filme(filmes_assistidos,nome):
+    
     filme = [str(nome), "", "", "", ""]
     filmes_assistidos.append(filme)
 
 def listar_filmes(filmes_assistidos):
+    
     for item in range(len(filmes_assistidos)):
         print(item+1,':', filmes_assistidos[item])
 
@@ -27,7 +29,7 @@ def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
                     break
 
             if not ja_existe:
-                print('O filme:', favorito, 'foi adicionado a sua lista de favoritos!')
+                print('O filme', favorito, 'foi adicionado a sua lista de favoritos!')
                 favoritos.append(favorito)
             else:
                 print('Este filme já está em sua lista de favoritos!')
@@ -39,8 +41,13 @@ def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
 
 def listar_favoritos(favoritos):
     
+    if not favoritos:
+       return 'Não existe nenhum filme na sua lista de favoritos ainda!'
+    
+    resultado = ""
     for item in range(len(favoritos)):
-        return print(item+1,':', favoritos[item])
+        resultado +=f' {item+1} : {favoritos[item]}\n'
+    return resultado
         
 
     
