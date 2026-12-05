@@ -1,8 +1,6 @@
 def editar_filme(filmes_assistidos):
-
     nome = input('Qual filme deseja editar?').lower()
     print('Oque deseja editar?\n "0" = nome \n "1" = nota \n "2" = Data \n "3" = Streaming \n "4" = Analise')
-    
     while True:
         try:
             indice = int(input())
@@ -10,10 +8,8 @@ def editar_filme(filmes_assistidos):
                 break
             else:
                 print("opção inválida! Tente novamente")
-            
         except ValueError:
-            print("Opção inválida! Tente novamente")
-            
+            print("Opção inválida! Tente novamente") 
     print('Substituir por:')
     dado = input()
     f = False
@@ -24,6 +20,17 @@ def editar_filme(filmes_assistidos):
             f = True
     if f == False:
         print('Algo deu errado!')
+        
+def data(filmes_assistidos):
+    nome = input('Filme que deseja registrar a data: ').lower()
+    for filme in filmes_assistidos:
+        if filme[0] == nome:
+            data = input('Digite a data:')
+            filme[2] = data
+            print('Data salva com sucesso!')
+            return filmes_assistidos
+    print('Filme não encontrado!')
+    return filmes_assistidos
 
 
 
