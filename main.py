@@ -1,6 +1,4 @@
-import andre 
-import pedin 
-import pedroma
+import lib
 from estilo import(
     mostrar_menu,
     mostrar_sucesso,
@@ -21,45 +19,45 @@ while Executando:
     if op == "1":
         nome = ler_entrada('Digite aqui o nome do filme: ').lower().strip()
         if nome:
-            andre.adicionar_filme(filmes_assistidos, nome)
+            lib.adicionar_filme(filmes_assistidos, nome)
             mostrar_sucesso('Filme adicionado!')
         else:
             mostrar_erro('Erro! Digite um nome de filme válido.')
             
     elif op == '2':
-        andre.listar_filmes(filmes_assistidos)
+        lib.listar_filmes(filmes_assistidos)
     
     elif op == '3':
         buscar_nome = ler_entrada('Digite aqui o nome do filme que deseja buscar: ').lower()
-        if andre.buscar_filme(filmes_assistidos,buscar_nome):
+        if lib.buscar_filme(filmes_assistidos,buscar_nome):
             mostrar_sucesso('Filme encontrado!')
         else:
             mostrar_aviso('Filme não encontrado!')
     
     elif op == '4':
-        pedroma.editar_filme(filmes_assistidos)
+        lib.editar_filme(filmes_assistidos)
 
     elif op == '5':
-        pedin.remover_filme(filmes_assistidos)
+        lib.remover_filme(filmes_assistidos)
     
     elif op == '6':
-        pedin.avaliar_filme(filmes_assistidos)
+        lib.avaliar_filme(filmes_assistidos)
     
     elif op == '7':
-        pedin.adicionar_comentario(filmes_assistidos)
+        lib.adicionar_comentario(filmes_assistidos)
     
     elif op == '8':
         favorito = ler_entrada('Digite aqui o filme que deseja favoritar: ').strip()
-        andre.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
+        lib.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
 
     elif op == '9':
-       print(andre.listar_favoritos(favoritos))
+       print(lib.listar_favoritos(favoritos))
 
     elif op == '10':
-        pedroma.data(filmes_assistidos)
+        lib.data(filmes_assistidos)
 
     elif op == '11':
-        pedroma.streaming(filmes_assistidos)
+        lib.streaming(filmes_assistidos)
     
     elif op == '12':
         mostrar_aviso('Saindo...volte em breve!')
