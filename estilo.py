@@ -16,3 +16,4 @@ def mostrar_menu():
 
 def mostrar_sucesso(mensagem):
     console.print('[bold bright_green]' + mensagem + '[/bold bright_green]')
+
