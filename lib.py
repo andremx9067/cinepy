@@ -1,3 +1,22 @@
+import csv
+arquivo = open("filmes.csv", "r", encoding="utf-8")
+linhas = arquivo.readlines()
+filmes_assistidos = []
+for i in range(len(linhas)):
+    linha = []
+    texto = ""
+    for j in range(len(linhas[i])):
+        if linhas[i][j] != "," and linhas[i][j] !=  "\n":
+            texto += linhas[i][j]
+        else:
+            linha.append(texto)
+            texto = ""
+    if texto != "":
+        linha.append(texto)
+    filmes_assistidos.append(linha)
+arquivo.close()
+filmes_assistidos = filmes_assistidos[1:]
+
 from estilo import(
     mostrar_menu,
     mostrar_sucesso,
@@ -10,7 +29,9 @@ def adicionar_filme(filmes_assistidos,nome):
     
     filme = [str(nome), "", "", "", ""]
     filmes_assistidos.append(filme)
-
+    arquivo = open("filmes.csv", "a", encoding="utf-8")
+    arquivo.write(nome + ",,,,\n")
+    arquivo.close()
 def listar_filmes(filmes_assistidos):
     
     for item in range(len(filmes_assistidos)):

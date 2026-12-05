@@ -4,11 +4,9 @@ from estilo import(
     mostrar_sucesso,
     mostrar_erro,
     ler_entrada,
-    mostrar_aviso
-)
-
+    mostrar_aviso)
+filmes_assistidos = lib.filmes_assistidos
 favoritos = []
-filmes_assistidos = []
 Executando = True
 
 while Executando:
