@@ -1,3 +1,7 @@
+from estilo import(
+    mostrar_sucesso
+)
+
 def adicionar_filme(filmes_assistidos,nome):
     
     filme = [str(nome), "", "", "", ""]
@@ -29,7 +33,7 @@ def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
                     break
 
             if not ja_existe:
-                print('O filme', favorito, 'foi adicionado a sua lista de favoritos!')
+                mostrar_sucesso('O filme',favorito,'foi adicionado a sua lista de favoritos!')
                 favoritos.append(favorito)
             else:
                 print('Este filme já está em sua lista de favoritos!')

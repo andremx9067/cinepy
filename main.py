@@ -1,15 +1,17 @@
 import andre 
 import pedin 
 import pedroma
-
-print('Bem vindo ao CinePy!')
-print('-'*50)
+from estilo import(
+    mostrar_menu,
+    mostrar_sucesso
+)
 
 favoritos = []
 filmes_assistidos = []
+Executando = True
 
-while True:
-    print(f' 1: Adicionar filme {" "*6} 2: Listar filmes\n 3: Buscar filme {" "*9} 4: Editar filme\n 5: Remover filme {" "*8} 6: Avaliar filme\n 7: Adicionar comentário {" "} 8: Favoritar filme\n 9: Listar favoritos      10: Sair\n')
+while Executando:
+    mostrar_menu()
     op = input().strip()
     print('-'*50)
     
@@ -17,7 +19,7 @@ while True:
         nome = input('Digite aqui o nome do filme: ').lower().strip()
         if nome:
             andre.adicionar_filme(filmes_assistidos, nome)
-            print('Filme adicionado!')
+            mostrar_sucesso('Filme adicionado!')
         else:
             print('Erro! Digite um nome de filme válido.')
             
@@ -27,7 +29,7 @@ while True:
     elif op == '3':
         buscar_nome = input('Digite aqui o nome do filme que deseja buscar: ').lower()
         if andre.buscar_filme(filmes_assistidos,buscar_nome):
-            print('Filme encontrado!\n',andre.buscar_filme(filmes_assistidos,buscar_nome))
+            mostrar_sucesso('Filme encontrado!')
         else:
             print('Filme não encontrado!')
     
@@ -52,7 +54,7 @@ while True:
     
     elif op == '10':
         print('Saindo...volte em breve!')
-        break
+        Executando = False
 
     else:
         print('Ops! parece que essa opção não existe.' )

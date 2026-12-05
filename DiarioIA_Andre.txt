@@ -1,1 +1,18 @@
+#Diário de IA
+Autor: André 
 
+-> Pergunta: que erro e esse? PS C:\Users\Cliente\projeto_cinepy\cinepy> git pull
+
+Updating 3a18530..6fac3e8
+
+error: Your local changes to the following files would be overwritten by merge:
+
+__pycache__/andre.cpython-314.pyc
+
+__pycache__/pedin.cpython-314.pyc
+
+Please commit your changes or stash them before you merge.
+
+Aborting
+
+-> O que aprendi: Devo usar git rm -f pycache/andre.cpython-314.pyc  git rm -f pycache/pedin.cpython-314.pyc   git rm -f pycache/pedroma.cpython-314.pyc e criar um .gitignore para evitar que isso aconteca novamente.
