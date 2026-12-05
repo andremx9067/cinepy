@@ -3,7 +3,10 @@ import pedin
 import pedroma
 from estilo import(
     mostrar_menu,
-    mostrar_sucesso
+    mostrar_sucesso,
+    mostrar_erro,
+    ler_entrada,
+    mostrar_aviso
 )
 
 favoritos = []
@@ -12,26 +15,26 @@ Executando = True
 
 while Executando:
     mostrar_menu()
-    op = input().strip()
+    op = ler_entrada(" ").strip()
     print('-'*50)
     
     if op == "1":
-        nome = input('Digite aqui o nome do filme: ').lower().strip()
+        nome = ler_entrada('Digite aqui o nome do filme: ').lower().strip()
         if nome:
             andre.adicionar_filme(filmes_assistidos, nome)
             mostrar_sucesso('Filme adicionado!')
         else:
-            print('Erro! Digite um nome de filme válido.')
+            mostrar_erro('Erro! Digite um nome de filme válido.')
             
     elif op == '2':
         andre.listar_filmes(filmes_assistidos)
     
     elif op == '3':
-        buscar_nome = input('Digite aqui o nome do filme que deseja buscar: ').lower()
+        buscar_nome = ler_entrada('Digite aqui o nome do filme que deseja buscar: ').lower()
         if andre.buscar_filme(filmes_assistidos,buscar_nome):
             mostrar_sucesso('Filme encontrado!')
         else:
-            print('Filme não encontrado!')
+            mostrar_aviso('Filme não encontrado!')
     
     elif op == '4':
         pedroma.editar_filme(filmes_assistidos)
@@ -46,18 +49,18 @@ while Executando:
         pedin.adicionar_comentario(filmes_assistidos)
     
     elif op == '8':
-        favorito = input('Digite aqui o filme que deseja favoritar: ').strip()
+        favorito = ler_entrada('Digite aqui o filme que deseja favoritar: ').strip()
         andre.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
 
     elif op == '9':
        print(andre.listar_favoritos(favoritos))
     
     elif op == '10':
-        print('Saindo...volte em breve!')
+        mostrar_aviso('Saindo...volte em breve!')
         Executando = False
 
     else:
-        print('Ops! parece que essa opção não existe.' )
+        mostrar_aviso('Ops! parece que essa opção não existe.' )
     
     print('-'*50)
 

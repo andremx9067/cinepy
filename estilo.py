@@ -17,3 +17,11 @@ def mostrar_menu():
 def mostrar_sucesso(mensagem):
     console.print('[bold bright_green]' + mensagem + '[/bold bright_green]')
 
+def mostrar_erro(mensagem):
+    console.print('[bold bright_magenta]' + mensagem + '[/bold bright_magenta]')
+
+def ler_entrada(pergunta):
+    return console.input('[bold bright_yellow]' + pergunta + '[/bold bright_yellow]')
+
+def mostrar_aviso(mensagem):
+    return console.print('[bold bright_red]' + mensagem + '[/bold bright_red]')
