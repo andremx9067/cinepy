@@ -32,5 +32,16 @@ def data(filmes_assistidos):
     print('Filme não encontrado!')
     return filmes_assistidos
 
+def streaming(filmes_assistidos):
+    nome = input('Filme que deseja registrar o streaming: ').lower()
+    for filme in filmes_assistidos:
+        if filme[0] == nome:
+            plat = input('Escreva o nome do streaming:')
+            filme[3] = plat
+            print('streaming salvo com sucesso!')
+            return filmes_assistidos
+    print('Filme não encontrado!')
+    return filmes_assistidos
+
 
 
