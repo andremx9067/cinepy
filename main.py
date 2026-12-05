@@ -54,8 +54,14 @@ while Executando:
 
     elif op == '9':
        print(andre.listar_favoritos(favoritos))
-    
+
     elif op == '10':
+        pedroma.data(filmes_assistidos)
+
+    elif op == '11':
+        pedroma.streaming(filmes_assistidos)
+    
+    elif op == '12':
         mostrar_aviso('Saindo...volte em breve!')
         Executando = False
 

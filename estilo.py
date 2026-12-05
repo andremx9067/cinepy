@@ -10,7 +10,8 @@ def mostrar_menu():
         '[bold yellow]3: Buscar filme        4: Editar filme[/bold yellow]\n'
         '[bold yellow]5: Remover filme       6: Avaliar filme[/bold yellow]\n'
         '[bold yellow]7 Adicionar comentário 8: Favoritar filme[/bold yellow]\n'
-        '[bold yellow]9 Listar favoritos     [bold red]10: Sair[/bold red]'
+        '[bold yellow]9 Listar favoritos     10: Inserir data [/bold yellow]\n'
+        '[bold yellow]11: Inserir streaming[/bold yellow]  [bold red]12: Sair[/bold red]'
     )
     console.print(Panel(opcoes, title='CinePy', border_style='bright_cyan'))
 
