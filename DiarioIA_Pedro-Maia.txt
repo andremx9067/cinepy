@@ -1,7 +1,9 @@
-03/12
-Tirei duvidas na ia  sobre transformar codigos em arquivo csv
+03/12/26
+Tirei duvidas na ia  sobre transformar codigos em arquivo csv,
+e também saber o porque esse erro FileNotFoundError acontece
+
 ------------------------------------------------------------------
-04/12
+04/12/26
 Utilizei a IA para me ajudar a resolver um conflito
 que aconteceu ao executar o comando git pull origin main.
 O problema estava nos arquivos temporários da pasta __pycache__.
