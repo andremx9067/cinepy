@@ -1,21 +1,21 @@
 import csv
-arquivo = open("filmes.csv", "r", encoding="utf-8")
-linhas = arquivo.readlines()
-filmes_assistidos = []
-for i in range(len(linhas)):
-    linha = []
-    texto = ""
-    for j in range(len(linhas[i])):
-        if linhas[i][j] != "," and linhas[i][j] !=  "\n":
-            texto += linhas[i][j]
-        else:
-            linha.append(texto)
-            texto = ""
-    if texto != "":
-        linha.append(texto)
-    filmes_assistidos.append(linha)
-arquivo.close()
-filmes_assistidos = filmes_assistidos[1:]
+def salvar_filmes(filmes_assistidos):
+    with open("filmes.csv", "w", newline="", encoding="utf-8") as arquivo:
+        escritor= csv.writer(arquivo)
+        escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
+        escritor.writerows(filmes_assistidos)
+
+def carregar_filmes():
+    try:
+        with open("filmes.csv", "r", newline="", encoding="utf-8") as arquivo:
+            leitor= csv.reader(arquivo)
+            next(leitor,None)
+            return list(leitor)
+    except FileNotFoundError:
+        with open("filmes.csv", "w", newline="" , encoding="utf-8") as arquivo:
+            escritor= csv.writer(arquivo)
+            escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
+        return []
 
 from estilo import(
     mostrar_menu,
@@ -26,12 +26,10 @@ from estilo import(
 )
 
 def adicionar_filme(filmes_assistidos,nome):
-    
     filme = [str(nome), "", "", "", ""]
     filmes_assistidos.append(filme)
-    arquivo = open("filmes.csv", "a", encoding="utf-8")
-    arquivo.write(nome + ",,,,\n")
-    arquivo.close()
+    salvar_filmes(filmes_assistidos)
+
 def listar_filmes(filmes_assistidos):
     
     for item in range(len(filmes_assistidos)):
@@ -40,7 +38,7 @@ def listar_filmes(filmes_assistidos):
 def buscar_filme(filmes_assistidos,buscar_nome):
     
     for filme in filmes_assistidos:
-        if filme[0].lower() == buscar_nome.lower():
+        if filme[0].lower().strip() == buscar_nome.lower().strip():
             return filme
     return False
 
@@ -72,6 +70,7 @@ def remover_filme(filmes_assistidos):
     for filme in filmes_assistidos:
         if filme[0].lower() == filme_remover:
             filmes_assistidos.remove(filme)
+            salvar_filmes(filmes_assistidos)
             mostrar_sucesso("Filme " + filme[0] + " removido com sucesso!")
             return filmes_assistidos
     return filmes_assistidos
@@ -82,6 +81,7 @@ def avaliar_filme( filmes_assistidos):
         if filme[0].lower() ==  filme_avaliar:
             nota = input('Digite sua nota para "' + filme[0] + '": ')
             filme[1] = nota
+            salvar_filmes(filmes_assistidos)
             mostrar_sucesso('Nota ' + str(nota) + ' salva com sucesso!')
             return filmes_assistidos
     mostrar_aviso('Filme não encontrado!')
@@ -90,9 +90,10 @@ def avaliar_filme( filmes_assistidos):
 def adicionar_comentario(filmes_assistidos):
     filme_comentar = input("Digite o nome do filme que deseja comentar: ")
     for filme in filmes_assistidos:
-        if filme[0].lower() == filme_comentar.lower():
+        if filme[0].lower().strip() == filme_comentar.lower().strip():
             comentario = input("Digite o comentário do filme: ")
-            filme.append(comentario)
+            filme[4] = comentario
+            salvar_filmes(filmes_assistidos)
             mostrar_sucesso("Comentário adicionado com sucesso")
             return filmes_assistidos
     mostrar_aviso("Filme não encontrado!")
@@ -138,6 +139,7 @@ def data(filmes_assistidos):
         if filme[0] == nome:
             data = input('Digite a data:')
             filme[2] = data
+            salvar_filmes(filmes_assistidos)
             print('Data salva com sucesso!')
             return filmes_assistidos
     print('Filme não encontrado!')
@@ -149,6 +151,7 @@ def streaming(filmes_assistidos):
         if filme[0] == nome:
             plat = input('Escreva o nome do streaming:')
             filme[3] = plat
+            salvar_filmes(filmes_assistidos)
             print('streaming salvo com sucesso!')
             return filmes_assistidos
     print('Filme não encontrado!')

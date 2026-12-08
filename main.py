@@ -5,7 +5,7 @@ from estilo import(
     mostrar_erro,
     ler_entrada,
     mostrar_aviso)
-filmes_assistidos = lib.filmes_assistidos
+filmes_assistidos = lib.carregar_filmes()
 favoritos = []
 Executando = True
 

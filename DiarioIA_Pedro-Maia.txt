@@ -1,3 +1,4 @@
+#Diário de IA
 03/12/26
 Tirei duvidas na ia  sobre transformar codigos em arquivo csv,
 e também saber o porque esse erro FileNotFoundError acontece
