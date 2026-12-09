@@ -1,24 +1,5 @@
 import csv
-import os
-def salvar_filmes(filmes_assistidos):
-    if os.path.exists("filmes.csv"):
-        with open("filmes.csv", "w", newline="", encoding="utf-8") as arquivo:
-            escritor= csv.writer(arquivo)
-            escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
-            escritor.writerows(filmes_assistidos)
-
-def carregar_filmes():
-    try:
-        with open("filmes.csv", "r", newline="", encoding="utf-8") as arquivo:
-            leitor= csv.reader(arquivo)
-            next(leitor,None)
-            return list(leitor)
-    except FileNotFoundError:
-        with open("filmes.csv", "w", newline="" , encoding="utf-8") as arquivo:
-            escritor= csv.writer(arquivo)
-            escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
-        return []
-
+from pathlib import Path
 from estilo import(
     mostrar_menu,
     mostrar_sucesso,
@@ -26,6 +7,26 @@ from estilo import(
     ler_entrada,
     mostrar_aviso
 )
+
+csv_path = Path(__file__).resolve().parent / "filmes.csv"
+
+def salvar_filmes(filmes_assistidos):
+    with open(csv_path, "w", newline="", encoding="utf-8") as arquivo:
+        escritor= csv.writer(arquivo)
+        escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
+        escritor.writerows(filmes_assistidos)
+
+def carregar_filmes():
+    try:
+        with open(csv_path, "r", newline="", encoding="utf-8") as arquivo:
+            leitor= csv.reader(arquivo)
+            next(leitor,None)
+            return list(leitor)
+    except FileNotFoundError:
+        with open(csv_path, "w", newline="" , encoding="utf-8") as arquivo:
+            escritor= csv.writer(arquivo)
+            escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
+        return []
 
 def adicionar_filme(filmes_assistidos,nome):
     filme = [str(nome), "", "", "", ""]
