@@ -6,14 +6,14 @@ console = Console()
 
 def mostrar_menu():
     opcoes = (
-        '[bold yellow]1: Adicionar filme     2: Listar filmes[/bold yellow]\n'
-        '[bold yellow]3: Buscar filme        4: Editar filme[/bold yellow]\n'
-        '[bold yellow]5: Remover filme       6: Avaliar filme[/bold yellow]\n'
-        '[bold yellow]7 Adicionar comentário 8: Favoritar filme[/bold yellow]\n'
-        '[bold yellow]9 Listar favoritos     10: Inserir data [/bold yellow]\n'
-        '[bold yellow]11: Inserir streaming[/bold yellow]  [bold red]12: Sair[/bold red]'
+        '[bold bright_yellow]1: Adicionar filme       2: Listar filmes[/bold bright_yellow]\n'
+        '[bold bright_yellow]3: Buscar filme          4: Editar filme[/bold bright_yellow]\n'
+        '[bold bright_yellow]5: Remover filme         6: Avaliar filme[/bold bright_yellow]\n'
+        '[bold bright_yellow]7: Adicionar comentário  8: Favoritar filme[/bold bright_yellow]\n'
+        '[bold bright_yellow]9: Listar favoritos      10: Inserir data [/bold bright_yellow]\n'
+        '[bold bright_yellow]11: Inserir streaming  [/bold bright_yellow]  [bold red]12: Sair[/bold red]'
     )
-    console.print(Panel(opcoes, title='CinePy', border_style='bright_cyan'))
+    console.print(Panel(opcoes, title='CinePy', border_style='bright_yellow'))
 
 def mostrar_sucesso(mensagem):
     console.print('[bold bright_green]' + mensagem + '[/bold bright_green]')
@@ -26,3 +26,6 @@ def ler_entrada(pergunta):
 
 def mostrar_aviso(mensagem):
     return console.print('[bold bright_red]' + mensagem + '[/bold bright_red]')
+
+def divisoria():
+    console.rule(style='bright_yellow')

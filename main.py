@@ -4,7 +4,9 @@ from estilo import(
     mostrar_sucesso,
     mostrar_erro,
     ler_entrada,
-    mostrar_aviso)
+    mostrar_aviso,
+    divisoria)
+
 filmes_assistidos = lib.carregar_filmes()
 favoritos = []
 Executando = True
@@ -12,7 +14,7 @@ Executando = True
 while Executando:
     mostrar_menu()
     op = ler_entrada(" ").strip()
-    print('-'*50)
+    divisoria()
     
     if op == "1":
         nome = ler_entrada('Digite aqui o nome do filme: ').lower().strip()
@@ -64,7 +66,7 @@ while Executando:
     else:
         mostrar_aviso('Ops! parece que essa opção não existe.' )
     
-    print('-'*50)
+    divisoria()
 
 
     
