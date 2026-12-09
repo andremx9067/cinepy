@@ -16,3 +16,9 @@ o .gitignore para ignorar esses arquivos e
 comandos do Git para resolver conflitos e
 sincronizar o projeto com o repositório remoto.
 ----------------------------------------------------------------------
+
+05/12/26
+Utilizei a ia para pesquisar sobre try e except.
+Aprendi que ele se tiver um erro ele vai evitar esse erro e não
+vai parar o progama,vai continuar, pois se não utilizasse ele teria
+que rodar o codigo denovo.
