@@ -1,9 +1,11 @@
 import csv
+import os
 def salvar_filmes(filmes_assistidos):
-    with open("filmes.csv", "w", newline="", encoding="utf-8") as arquivo:
-        escritor= csv.writer(arquivo)
-        escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
-        escritor.writerows(filmes_assistidos)
+    if os.path.exists("filmes.csv"):
+        with open("filmes.csv", "w", newline="", encoding="utf-8") as arquivo:
+            escritor= csv.writer(arquivo)
+            escritor.writerow(["Nome", "Nota","Data", "Streaming", "Comentario"])
+            escritor.writerows(filmes_assistidos)
 
 def carregar_filmes():
     try:
