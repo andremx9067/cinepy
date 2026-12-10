@@ -8,7 +8,6 @@ from estilo import(
     divisoria)
 
 filmes_assistidos = lib.carregar_filmes()
-favoritos = []
 executando = True
 
 while executando:
@@ -48,21 +47,14 @@ while executando:
     
     elif op == '7':
         lib.adicionar_comentario(filmes_assistidos)
-    
+        
     elif op == '8':
-        favorito = ler_entrada('Digite aqui o filme que deseja favoritar: ').strip()
-        lib.adicionar_favoritos(favoritos, filmes_assistidos, favorito)
-
-    elif op == '9':
-       print(lib.listar_favoritos(favoritos))
-
-    elif op == '10':
         lib.data(filmes_assistidos)
 
-    elif op == '11':
+    elif op == '9':
         lib.streaming(filmes_assistidos)
     
-    elif op == '12':
+    elif op == '10':
         mostrar_aviso('Saindo...volte em breve!')
         executando = False
 
