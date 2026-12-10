@@ -9,9 +9,9 @@ from estilo import(
 
 filmes_assistidos = lib.carregar_filmes()
 favoritos = []
-Executando = True
+executando = True
 
-while Executando:
+while executando:
     mostrar_menu()
     op = ler_entrada(" ").strip()
     divisoria()
@@ -64,7 +64,7 @@ while Executando:
     
     elif op == '12':
         mostrar_aviso('Saindo...volte em breve!')
-        Executando = False
+        executando = False
 
     else:
         mostrar_aviso('Ops! parece que essa opção não existe.' )

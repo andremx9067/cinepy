@@ -118,7 +118,7 @@ def adicionar_favoritos(favoritos, filmes_assistidos, favorito):
                 mostrar_sucesso('O filme ' + favorito + ' foi adicionado a sua lista de favoritos!')
                 favoritos.append(favorito)
             else:
-                mostrar_sucesso('Este filme já está em sua lista de favoritos!')
+                mostrar_aviso('Este filme já está em sua lista de favoritos!')
 
             break
 
