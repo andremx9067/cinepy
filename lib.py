@@ -1,7 +1,6 @@
 import csv
 from pathlib import Path
 from estilo import(
-    mostrar_menu,
     mostrar_sucesso,
     mostrar_erro,
     ler_entrada,

@@ -29,8 +29,11 @@ while Executando:
     
     elif op == '3':
         buscar_nome = ler_entrada('Digite aqui o nome do filme que deseja buscar: ').lower().strip()
-        if lib.buscar_filme(filmes_assistidos,buscar_nome):
+        
+        filme = lib.buscar_filme(filmes_assistidos,buscar_nome)
+        if filme:
             mostrar_sucesso('Filme encontrado!')
+            print(filme)
         else:
             mostrar_aviso('Filme não encontrado!')
     
