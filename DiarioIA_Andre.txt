@@ -1,11 +1,11 @@
 #Diário de IA
 Autor: André 
 
+03/12/2026
+
 -------------------------------------------------------------------------------------------------------
 
 -> Pergunta: que erro e esse? PS C:\Users\Cliente\projeto_cinepy\cinepy> git pull
-
--------------------------------------------------------------------------------------------------------
 
 Updating 3a18530..6fac3e8
 
@@ -24,3 +24,13 @@ Aborting
 -> O que aprendi: Devo usar git rm -f pycache/andre.cpython-314.pyc  
 git rm -f pycache/pedin.cpython-314.pyc  
 git rm -f pycache/pedroma.cpython-314.pyc e criar um .gitignore para evitar que isso aconteca novamente.
+
+07/12/2026
+-------------------------------------------------------------------------------------------------------
+
+-> Quais são as principais cores que dá para ser usado para estilizar no rich?
+
+-------------------------------------------------------------------------------------------------------
+
+-> O que aprendi: Existe uma variedade de cores sendo as principais as cores verde,vermelho,amarelo,azul,magenta dentre outras cores
+

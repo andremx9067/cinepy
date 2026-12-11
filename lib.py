@@ -45,21 +45,21 @@ def buscar_filme(filmes_assistidos,buscar_nome):
     return False
 
 def editar_filme(filmes_assistidos):
-    nome = ler_entrada('Qual filme deseja editar?').lower()
+    nome = ler_entrada('Qual filme deseja editar? ').lower().strip()
     print('Oque deseja editar?\n "0" = nome \n "1" = nota \n "2" = Data \n "3" = Streaming \n "4" = Comentário')
     while True:
         try:
-            indice = int(input())
+            indice = int(input('Digite uma opção: ' ))
             if  0 <= indice <= 4:
                 break
             else:
-                mostrar_aviso("opção inválida! Tente novamente")
+                mostrar_aviso("Opção inválida! Tente novamente")
         except ValueError:
             mostrar_aviso("Opção inválida! Tente novamente")
     dado = ler_entrada('Substituir por: ')
     f = False
     for filme in filmes_assistidos:
-        if filme[0] == nome:
+        if filme[0].lower().strip() == nome:
             filme[indice] = dado
             salvar_filmes(filmes_assistidos)
             mostrar_sucesso('dado alterados!')
@@ -73,8 +73,9 @@ def remover_filme(filmes_assistidos):
         if filme[0].lower() == filme_remover:
             filmes_assistidos.remove(filme)
             salvar_filmes(filmes_assistidos)
-            mostrar_sucesso("Filme " + filme[0] + " removido com sucesso!")
+            mostrar_sucesso('Filme "' + filme[0] + '" removido com sucesso!')
             return filmes_assistidos
+    mostrar_aviso('Erro! Filme não encontrado!')
     return filmes_assistidos
 
 def avaliar_filme( filmes_assistidos):
@@ -102,10 +103,10 @@ def adicionar_comentario(filmes_assistidos):
     return filmes_assistidos
  
 def data(filmes_assistidos):
-    nome = ler_entrada('Filme que deseja registrar a data: ').lower()
+    nome = ler_entrada('Filme que deseja registrar a data: ').lower().strip()
     for filme in filmes_assistidos:
-        if filme[0] == nome:
-            data = ler_entrada('Digite a data:')
+        if filme[0].strip().lower() == nome:
+            data = ler_entrada('Digite a data:').strip()
             filme[2] = data
             salvar_filmes(filmes_assistidos)
             mostrar_sucesso('Data salva com sucesso!')
@@ -114,10 +115,10 @@ def data(filmes_assistidos):
     return filmes_assistidos
 
 def streaming(filmes_assistidos):
-    nome = ler_entrada('Filme que deseja registrar o streaming: ').lower()
+    nome = ler_entrada('Filme que deseja registrar o streaming: ').lower().strip()
     for filme in filmes_assistidos:
-        if filme[0] == nome:
-            plat = input('Escreva o nome do streaming:')
+        if filme[0].lower().strip() == nome:
+            plat = input('Escreva o nome do streaming:').strip()
             filme[3] = plat
             salvar_filmes(filmes_assistidos)
             mostrar_sucesso('streaming salvo com sucesso!')
