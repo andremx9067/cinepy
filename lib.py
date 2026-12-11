@@ -55,13 +55,13 @@ def editar_filme(filmes_assistidos):
             else:
                 mostrar_aviso("opção inválida! Tente novamente")
         except ValueError:
-            mostrar_aviso("Opção inválida! Tente novamente") 
-    print('Substituir por:')
-    dado = input()
+            mostrar_aviso("Opção inválida! Tente novamente")
+    dado = ler_entrada('Substituir por: ')
     f = False
     for filme in filmes_assistidos:
         if filme[0] == nome:
             filme[indice] = dado
+            salvar_filmes(filmes_assistidos)
             mostrar_sucesso('dado alterados!')
             f = True
     if f == False:

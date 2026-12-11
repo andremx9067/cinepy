@@ -5,7 +5,7 @@ console = Console()
 
 def mostrar_menu():
     opcoes = (
-        '[bold bright_white]1: Adicionar comentário       2: Listar filmes[/bold bright_white]\n'
+        '[bold bright_white]1: Adicionar filme            2: Listar filmes[/bold bright_white]\n'
         '[bold bright_white]3: Buscar filme               4: Editar filme[/bold bright_white]\n'
         '[bold bright_white]5: Remover filme              6: Avaliar filme[/bold bright_white]\n'
         '[bold bright_white]7: Adicionar comentário       8: Inserir data[/bold bright_white]\n'
