@@ -22,3 +22,7 @@ Utilizei a ia para pesquisar sobre try e except.
 Aprendi que ele se tiver um erro ele vai evitar esse erro e não
 vai parar o progama,vai continuar, pois se não utilizasse ele teria
 que rodar o codigo denovo.
+
+09/12/26
+pesquisei sobre o list(leitor,none)
+aprendi que Avança para a próxima linha do CSV, pulando o cabeçalho. Caso não exista uma próxima linha, retorna None em vez de gerar um erro.
